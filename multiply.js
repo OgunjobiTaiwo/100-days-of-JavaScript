@@ -79,7 +79,7 @@ for(let index = 0 ; index < number.length -1 ; index++){
     }
     if(checker > highest){
         highest = checker;
-        mode = [number[index]];
+        mode[index] = number;
     }
     else if(checker == highest && checker > 1){
         mode[mode.length] = number[index];
